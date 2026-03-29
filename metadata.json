@@ -1,0 +1,5 @@
+{
+  "name": "PersonAITrainer",
+  "description": "Your AI-powered personal trainer and nutritionist for personalized workout and meal plans.",
+  "requestFramePermissions": []
+}
